@@ -1,0 +1,13 @@
+# Package
+
+version       = "0.1.0"
+author        = "tcpm"
+description   = "source based package manager"
+license       = "GPL"
+srcDir        = "src"
+bin           = @["tcpm"]
+
+
+# Dependencies
+
+requires "nim >= 2.4.4"
