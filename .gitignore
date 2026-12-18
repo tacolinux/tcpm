@@ -6,3 +6,4 @@ nimble.paths
 nimbledeps
 tcpm
 src/tcpm
+test/
