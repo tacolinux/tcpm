@@ -10,7 +10,7 @@ bin           = @["tcpm"]
 
 # Dependencies
 
-requires "nim >= 2.4.4"
+requires "nim >= 2.2.4"
 requires "nimcrypto >= 0.7.3"
 requires "parsetoml >= 0.7.2"
 
