@@ -12,8 +12,7 @@ tcpm remove <name>                   remove installed package files
 tcpm list                            list installed packages
 tcpm installed <name>                check if installed
 tcpm info <name>                     show recipe info
-tcpm deps <name>                     show dependency tree
-tcpm rebuild                         rebuild tcpm from /usr/src/tcpm/tcpm.c (needs gcc)"""
+tcpm deps <name>                     show dependency tree"""
 
 var verbose* = false
 var test* = false
